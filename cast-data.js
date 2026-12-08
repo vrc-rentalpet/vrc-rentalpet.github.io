@@ -176,6 +176,21 @@ const CAST_DATA = [
     ],
   },
 
+  // ── まめ ──
+  {
+    name: 'まめ',
+    vrchatName: 'まめいぬ',
+    image: 'images/mame.webp',
+    description: 'いたずら好きで天真爛漫な<br>フェネックのあくまっ子！',
+    worldGenres: [
+      'チルワ',
+      'ホラーワールド',
+    ],
+    ngList: [
+
+    ],
+  },
+
   // ── 新しいキャストを追加するときはここにコピペ ──
   // {
   //   name: '名前',
