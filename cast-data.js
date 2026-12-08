@@ -180,7 +180,7 @@ const CAST_DATA = [
   {
     name: 'まめ',
     vrchatName: 'まめいぬ',
-    image: 'images/mame.webp',
+    image: 'images/mame.webp?v=20261208b', // 同名で差し替えたので ?v= でブラウザキャッシュを回避
     description: 'いたずら好きで天真爛漫な<br>フェネックのあくまっ子！',
     worldGenres: [
       'チルワ',
